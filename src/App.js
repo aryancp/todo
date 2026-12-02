@@ -37,6 +37,7 @@ export default function App() {
 	useHotkeys([['mod+J', () => toggleColorScheme()]]);
 
 	const taskTitle = useRef('');
+	
 	const taskSummary = useRef('');
 
 	function createTask() {
